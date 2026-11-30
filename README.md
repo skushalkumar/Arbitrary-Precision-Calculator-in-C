@@ -91,7 +91,7 @@ Compile all `.c` source files together using GCC:
 ```bash
 gcc *.c -o apc
 
-```
+
 Arbitrary-Precision-Calculator/
 │
 ├── main.c                     # Entry point, CLI validation, and sign/operation routing
@@ -111,4 +111,4 @@ Arbitrary-Precision-Calculator/
 ├── README.md                  # Project documentation
 │
 └── .gitignore                 # Excludes compiled binaries (a.out, apc) and object files
-```
+
